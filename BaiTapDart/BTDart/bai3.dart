@@ -15,7 +15,7 @@ void main(List<String> args) {
   int thuong = a ~/ b;
   print("Phần nguyên của $a chia cho $b là: $thuong");
 
-   stdout.write("Nhập số c và d: ");
+  stdout.write("Nhập số c và d: ");
   double c = double.parse(stdin.readLineSync()!);
   double d = double.parse(stdin.readLineSync()!);
   double tong1 = c + d;
